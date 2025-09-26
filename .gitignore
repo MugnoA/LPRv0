@@ -1,0 +1,17 @@
+#Ignorar el dataset generado
+Dataset/
+
+#Ignorar variables de entorno
+.env
+.vscode/
+
+#Ignorar modelos entrenados
+YoloV8/
+EasyOCR/
+
+#Ignorar copias de seguridad y pruebas
+camBU.py
+NewLPRBU.py
+
+#No sé que es
+__pycache__/
